@@ -91,7 +91,7 @@ def main(default_test: bool, default_hints_enabled: bool) -> None:
 
 if __name__ == '__main__':
     default_test = False
-    default_hints_enabled = False
+    default_hints_enabled = True
     main(default_test, default_hints_enabled)
 
 
