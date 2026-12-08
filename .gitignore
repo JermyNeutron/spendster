@@ -13,6 +13,7 @@ scratch1.py
 scratch2.py
 sfcu_checking_extracted_text.txt
 sfcu_checking_extracted_text_2.txt
+temp/
 test_csv_view.txt
 test_temp_scrape.txt
 test_temp.csv
