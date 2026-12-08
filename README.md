@@ -2,17 +2,19 @@
 A quick way to scrape your bank and credit card statements for your own personal tracking.
 
 >[!WARNING]
-> As of 07/25/2024, these are the only supported statements:
+> As of 12/08/2026, these are the only supported statements:
 >
 > **Checking Accounts**
-> - Chase Checking (+2 transaction pages)
-> - SchoolsFirst Credit Union Checking (1 page)
+> - Chase Checking
+> - SchoolsFirst Credit Union Checking
 >
 > **Credit Cards**
-> - Chase Sapphire Preferred (+2 transaction pages, card payments/credits not included)
-> - PayPal Credit (1 page)
-> - SchoolsFirst Credit Union Inspire (1 page)
-> - Synchrony Car Care (1 page)
+> - Chase Freedom Unlimited
+> - Chase Sapphire Preferred
+> - Chase United Explorer
+> - PayPal Credit
+> - SchoolsFirst Credit Union Inspire
+> - Synchrony Car Care
 >
 > This will be updated as additional statements and institutions are prepared. 
 
